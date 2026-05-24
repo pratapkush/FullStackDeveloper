@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Aanya Sharma | UX Designer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="index.html" class="site-nav__brand">Aanya Sharma</a>
+    <button type="button" class="site-nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav-menu">
+      <span class="site-nav__toggle-icon" aria-hidden="true"></span>
+    </button>
+    <div class="site-nav__actions">
+      <ul id="site-nav-menu" class="site-nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode">
+        <span class="theme-toggle__icon" aria-hidden="true">&#127769;</span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="about-header">
+    <h1 class="about-header__title">About Aanya</h1>
+    <p class="about-header__subtitle">Designer. Researcher. Coffee-driven optimist.</p>
+  </header>
+
+  <section class="about-stats reveal" aria-label="Career highlights">
+    <div class="about-stats__grid">
+      <div class="about-stats__item">
+        <span class="about-stats__number" data-target="5" data-suffix="+">0</span>
+        <span class="about-stats__label">years experience</span>
+      </div>
+      <div class="about-stats__item">
+        <span class="about-stats__number" data-target="30" data-suffix="+">0</span>
+        <span class="about-stats__label">shipped projects</span>
+      </div>
+      <div class="about-stats__item">
+        <span class="about-stats__number" data-target="12">0</span>
+        <span class="about-stats__label">awards</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-bio">
+    <div class="about-bio__grid">
+      <div class="about-bio__image-wrap reveal">
+        <img
+          class="about-bio__image"
+          src="https://placehold.co/400x400/4f46e5/ffffff?text=Aanya"
+          alt="Portrait of Aanya Sharma"
+          width="400"
+          height="400"
+        >
+      </div>
+      <div class="about-bio__text reveal">
+        <p>I design products at the intersection of business goals and human emotion. My happiest projects are the ones where a measurable metric (conversion, retention, time-on-task) moves <em>and</em> users send unsolicited thank-you messages.</p>
+        <p>Before design, I trained as a psychology major - which still shows up in how I run research. I believe the best interviews feel like good conversations, not interrogations.</p>
+        <p>When I'm not in Figma, you'll find me sketching in cafes, running ultra-marathons very slowly, or trying (and failing) to keep my plants alive.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-timeline">
+    <h2 class="about-timeline__heading">Career Timeline</h2>
+    <ol class="timeline">
+      <li class="timeline__entry reveal" style="transition-delay: 50ms">
+        <span class="timeline__year">2024</span>
+        <div class="timeline__content">
+          <p class="timeline__role">Senior UX Designer, Razorpay</p>
+          <p class="timeline__description">Leading checkout redesign for 8M users.</p>
+        </div>
+      </li>
+      <li class="timeline__entry reveal" style="transition-delay: 150ms">
+        <span class="timeline__year">2022</span>
+        <div class="timeline__content">
+          <p class="timeline__role">UX Designer, Byju's</p>
+          <p class="timeline__description">Owned learner onboarding for the K-12 app.</p>
+        </div>
+      </li>
+      <li class="timeline__entry reveal" style="transition-delay: 250ms">
+        <span class="timeline__year">2021</span>
+        <div class="timeline__content">
+          <p class="timeline__role">Product Designer, Practo</p>
+          <p class="timeline__description">Designed doctor-patient chat MVP.</p>
+        </div>
+      </li>
+      <li class="timeline__entry reveal" style="transition-delay: 350ms">
+        <span class="timeline__year">2020</span>
+        <div class="timeline__content">
+          <p class="timeline__role">Design Intern, Zomato</p>
+          <p class="timeline__description">Reshaped restaurant onboarding flow.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__column">
+        <p class="site-footer__brand">Aanya Sharma</p>
+        <p class="site-footer__tagline">Designing calm products for noisy industries.</p>
+      </div>
+      <div class="site-footer__column">
+        <p class="site-footer__heading">Quick links</p>
+        <ul class="site-footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <p class="site-footer__heading">Social</p>
+        <ul class="site-footer__social">
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn"><span aria-hidden="true">&#128188;</span></a></li>
+          <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Dribbble"><span aria-hidden="true">&#127912;</span></a></li>
+          <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Twitter"><span aria-hidden="true">&#128038;</span></a></li>
+          <li><a href="mailto:hello@aanyasharma.com" class="icon-btn" aria-label="Email"><span aria-hidden="true">&#9993;&#65039;</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-footer__bottom">&copy; 2026 Aanya Sharma &mdash; Built with curiosity <span class="footer-heart" aria-hidden="true">&#9829;</span> and Cursor.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

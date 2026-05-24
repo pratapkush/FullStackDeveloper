@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Inbox | Aanya Sharma | UX Designer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <!-- Main site navigation: stays pinned at the top while scrolling -->
+  <nav class="site-nav" aria-label="Main navigation">
+
+    <!-- Brand / logo area on the left -->
+    <a href="index.html" class="site-nav__brand">Aanya Sharma</a>
+
+    <button type="button" class="site-nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav-menu">
+      <span class="site-nav__toggle-icon" aria-hidden="true"></span>
+    </button>
+
+    <div class="site-nav__actions">
+    <!-- Page links on the right; "active" marks the current page -->
+    <ul id="site-nav-menu" class="site-nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html" class="active">Admin</a></li>
+    </ul>
+    <button type="button" class="theme-toggle" aria-label="Switch to dark mode">
+      <span class="theme-toggle__icon" aria-hidden="true">&#127769;</span>
+    </button>
+    </div>
+
+  </nav>
+
+  <header class="admin-header">
+    <h1 class="admin-header__title">Inbox</h1>
+    <p class="admin-header__subtitle">All contact-form messages, newest first.</p>
+  </header>
+
+  <section class="admin-main">
+    <div class="admin-toolbar">
+      <p id="admin-message-count" class="admin-toolbar__count" aria-live="polite">&#128236; 0 messages</p>
+      <label class="admin-toggle" for="admin-unread-only">
+        <input type="checkbox" id="admin-unread-only" class="admin-toggle__input">
+        <span class="admin-toggle__label">Unread only</span>
+      </label>
+    </div>
+
+    <div id="admin-inbox-grid" class="admin-inbox-grid" role="list" aria-label="Contact form messages"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__column">
+        <p class="site-footer__brand">Aanya Sharma</p>
+        <p class="site-footer__tagline">Designing calm products for noisy industries.</p>
+      </div>
+      <div class="site-footer__column">
+        <p class="site-footer__heading">Quick links</p>
+        <ul class="site-footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <p class="site-footer__heading">Social</p>
+        <ul class="site-footer__social">
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn"><span aria-hidden="true">&#128188;</span></a></li>
+          <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Dribbble"><span aria-hidden="true">&#127912;</span></a></li>
+          <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Twitter"><span aria-hidden="true">&#128038;</span></a></li>
+          <li><a href="mailto:hello@aanyasharma.com" class="icon-btn" aria-label="Email"><span aria-hidden="true">&#9993;&#65039;</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-footer__bottom">&copy; 2026 Aanya Sharma &mdash; Built with curiosity <span class="footer-heart" aria-hidden="true">&#9829;</span> and Cursor.</p>
+  </footer>
+
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

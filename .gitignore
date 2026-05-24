@@ -1,0 +1,9 @@
+supabase-config.js
+.tools/
+agent-tools/
+terminals/
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.local
